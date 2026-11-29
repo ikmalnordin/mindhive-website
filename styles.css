@@ -437,7 +437,7 @@ h3 {
   height: 20px;
 }
 
-.nav__cta--mobile {
+.nav__links .nav__cta--mobile {
   display: none;
 }
 
@@ -2468,7 +2468,7 @@ h3 {
     position: fixed;
     top: 0;
     right: 0;
-    bottom: 0;
+    height: 100vh;
     width: min(86vw, 360px);
     z-index: 110;
     display: flex;
