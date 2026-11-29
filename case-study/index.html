@@ -255,22 +255,57 @@
     </div>
   </section>
 
-  <!-- ============ QUOTE ============ -->
+  <!-- ============ WHAT THE SOLUTION LOOKED LIKE ============ -->
   <section class="section">
     <div class="container container--narrow">
-      <div class="testimonial-feature reveal">
-        <svg class="testimonial-feature__mark" aria-hidden="true"><use href="#ico-quote"/></svg>
-        <div>
-          <p class="testimonial-feature__quote">
-            "Learning new coding language, how to use the right chart for the right data."
-          </p>
-          <div class="testimonial-feature__attribution">
-            <strong>Nawal Adlina Mohd Ikbal</strong>
-            <span>IMAN Media Group</span>
+      <div class="section-head reveal">
+        <span class="eyebrow">
+          <span class="eyebrow__dot" aria-hidden="true"></span>
+          Under the Hood
+        </span>
+        <h2>What the solution actually looked like.</h2>
+      </div>
+
+      <div class="card reveal" style="margin-bottom: 24px;">
+        <div class="card__top">
+          <span class="card__num">1. Ingest &amp; Automated Calculations</span>
+        </div>
+        <p class="card__desc">
+          No more copying and pasting between files, or maintaining a dozen versions of the same spreadsheet. Raw files are dropped into the Smart Data Engine, and it does the rest — every reconciliation, every calculation, every business process, running like clockwork.
+        </p>
+
+        <div class="process-diagram reveal">
+          <div class="process-diagram__sources">
+            <div class="process-diagram__node"><svg class="ico" aria-hidden="true"><use href="#ico-file"/></svg><span>Raw File 1</span></div>
+            <div class="process-diagram__node"><svg class="ico" aria-hidden="true"><use href="#ico-file"/></svg><span>Raw File 2</span></div>
+            <div class="process-diagram__node"><svg class="ico" aria-hidden="true"><use href="#ico-file"/></svg><span>Raw File 3</span></div>
+            <div class="process-diagram__node"><svg class="ico" aria-hidden="true"><use href="#ico-file"/></svg><span>Raw File 4</span></div>
+            <div class="process-diagram__node"><svg class="ico" aria-hidden="true"><use href="#ico-file"/></svg><span>Raw File 5</span></div>
           </div>
+          <span class="process-diagram__arrow process-diagram__arrow--down" aria-hidden="true"><svg class="ico"><use href="#ico-arrow"/></svg></span>
+          <div class="process-diagram__node process-diagram__node--center"><svg class="ico" aria-hidden="true"><use href="#ico-engine"/></svg><span>Mindhive Smart Data Engine</span></div>
+          <span class="process-diagram__arrow process-diagram__arrow--down" aria-hidden="true"><svg class="ico"><use href="#ico-arrow"/></svg></span>
+          <ul class="process-diagram__steps">
+            <li><svg class="ico" aria-hidden="true"><use href="#ico-check"/></svg><span>Reconciliations across every source file</span></li>
+            <li><svg class="ico" aria-hidden="true"><use href="#ico-check"/></svg><span>Royalty and other business calculations</span></li>
+            <li><svg class="ico" aria-hidden="true"><use href="#ico-check"/></svg><span>Consolidation into one clean dataset</span></li>
+          </ul>
+          <span class="process-diagram__loop"><svg class="ico" aria-hidden="true"><use href="#ico-loop"/></svg>Runs automatically, every time new data lands</span>
         </div>
       </div>
-      <!-- CONFIRM: confirm "IMAN Media Group" is the same client as "Iman Publication" referenced above, per CLAUDE.md writing rules. -->
+
+      <div class="card reveal">
+        <div class="card__top">
+          <span class="card__num">2. Click &amp; Read Reports</span>
+        </div>
+        <p class="card__desc">
+          The output isn't another spreadsheet to maintain — it's a dashboard the team can open and read. The example below is a mock-up (mock layout, mock data) built to show the kind of reporting this produces, not Iman Publication's real figures.
+        </p>
+
+        <div class="gallery-frame reveal" style="margin-top: 20px;">
+          <img src="mock-dashboard.webp" width="1600" height="1084" alt="Mock sales reporting dashboard with illustrative data, showing KPI tiles, a sales-over-time chart, and a top-selling titles table" loading="lazy" decoding="async">
+        </div>
+      </div>
     </div>
   </section>
 
