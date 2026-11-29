@@ -1350,6 +1350,123 @@ h3 {
   color: var(--slate);
 }
 
+.hero__facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 22px 0;
+}
+
+.course-level {
+  padding: 32px;
+  border-radius: var(--radius-lg);
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  margin-bottom: 24px;
+}
+
+.course-level:last-child {
+  margin-bottom: 0;
+}
+
+.course-level__level {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  background-color: var(--amber-soft);
+  color: var(--amber-text);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.course-level__tagline {
+  color: var(--slate);
+  font-size: 1.02rem;
+  margin-top: 8px;
+}
+
+.course-level__who {
+  margin: 20px 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  color: var(--ink);
+  font-size: 0.96rem;
+  line-height: 1.65;
+}
+
+.course-level__who strong {
+  color: var(--ink);
+}
+
+.course-level__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+}
+
+.course-level__grid h4 {
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--amber-text);
+  margin-bottom: 14px;
+}
+
+.course-level__grid ul,
+.course-level__grid ol {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.course-level__grid ul li,
+.course-level__grid ol li {
+  list-style: none;
+  font-size: 0.93rem;
+  color: var(--slate);
+  line-height: 1.55;
+  padding-left: 1.7em;
+  position: relative;
+}
+
+.course-level__grid ul li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--amber-text);
+  font-weight: 700;
+}
+
+.course-level__grid ol {
+  counter-reset: step;
+}
+
+.course-level__grid ol li {
+  counter-increment: step;
+}
+
+.course-level__grid ol li::before {
+  content: counter(step) ".";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--amber-text);
+  font-weight: 700;
+}
+
+.course-level__grid ol li strong {
+  color: var(--ink);
+  display: block;
+  margin-bottom: 2px;
+}
+
 .faq-list {
   display: grid;
   gap: 12px;
@@ -1598,7 +1715,8 @@ h3 {
   .why-grid,
   .module-grid,
   .foot__grid,
-  .testimonial-grid {
+  .testimonial-grid,
+  .course-level__grid {
     grid-template-columns: 1fr;
   }
 
@@ -1611,6 +1729,10 @@ h3 {
     grid-template-columns: 1fr;
     padding: 28px;
     text-align: center;
+  }
+
+  .course-level {
+    padding: 24px;
   }
 
   .founder-card__photo {
