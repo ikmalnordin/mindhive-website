@@ -1252,6 +1252,44 @@ h3 {
   display: block;
 }
 
+.device-compare {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.device-compare__item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.device-compare__item--desktop {
+  flex: 1 1 440px;
+  min-width: 280px;
+}
+
+.device-compare__item--phone {
+  flex: 0 0 220px;
+  max-width: 220px;
+}
+
+.device-compare__item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-card);
+}
+
+.device-compare__caption {
+  font-size: 0.8rem;
+  color: var(--slate);
+  text-align: center;
+}
+
 .testimonial-card__logo {
   height: 20px;
   width: auto;
