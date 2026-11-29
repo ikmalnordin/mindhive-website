@@ -1675,6 +1675,7 @@ h3 {
 .hero__facts {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 10px;
   margin: 22px 0;
 }
