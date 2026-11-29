@@ -1,0 +1,102 @@
+# CLAUDE.md — mindhive.my website and marketing
+
+This file tells Claude Code what the Mindhive website is for, what the agreed offers and prices are, and what to change. Everything under "Decided" comes from the owner (Ikmal Nordin). Do not change decided items. Items under "Open" need the owner's answer before you build on them.
+
+## Business in one paragraph
+
+Mindhive (mindhive.my, Kuala Lumpur and Selangor) helps Malaysian teams escape Excel overload, either by training their people or by automating the process. The owner is narrowing from five offerings to two. The strongest proof is Iman Publication: it had many Excel files and a month of tedious calculations, tried Excel training first, then hired Mindhive for a data warehouse (delivered in 3 months), plus training and monthly support. Their month-long workload became 5 seconds.
+
+## Decided
+
+### Core message
+- Umbrella line: "We fix Excel overload: train your team, or automate the process."
+- Lead story: Iman Publication, "From a month of Excel work to 5 seconds."
+- Use "Mindhive Malaysia" (not "Mindhive" alone) in titles and descriptors. Other companies are called Mindhive, so the bare name does not rank well.
+
+### The two offers
+1. **Excel Skills Training** (basic to advanced; three levels: Foundations, Intermediate, Advanced)
+2. **Spreadsheet Automation Sprint**
+
+### Rate card
+| Offer | Price |
+|---|---|
+| Open cohort training (scheduled dates, mixed companies) | RM1,200 per person per day; runs only if at least 5 people register |
+| Private training, self-pay | RM6,000 per day, 5–20 people |
+| Private training, HRD Corp claimable | No listed price. "Request a quote" |
+| 3-day Training Programme, private | RM15,000 |
+| Spreadsheet Automation Sprint | RM4,999 |
+| Extra report or source (after the Sprint) | RM2,000 each |
+| Train + Automate bundle | RM9,999 (1 private training day + Sprint). The HRD Corp variant is a quote |
+| Per-head pricing for private sessions | None |
+
+### Sprint scope (use this exact scope everywhere)
+- Included: 1 report or workflow, up to 3 source files, automated in Google Sheets, handover walkthrough, 15 days of fixes.
+- "Fixes" means correcting errors in what was delivered. Changes or new sources count as extras at RM2,000 each.
+- Not included: more reports, extra sources, databases, dashboards outside Google Sheets.
+
+### Cohort rules (put on the cohort page)
+- Runs when 5 people have registered; registration closes 7 days before the date.
+- If it does not reach 5: move registrants to the next date or refund in full.
+- Collect payment or a deposit at registration. Set a seat cap.
+
+### Parked (remove from main nav and homepage, keep pages live for search, handle enquiries by quote)
+GenAI deployment, large data warehousing projects, OneGo, Whizzard, Smart Tahfiz, the Data and AI training tracks. Keep Hikmah Tech (tanyalahustaz.com) as a single "also built" proof line, not a main offer.
+
+## Website state (as of 29 Nov 2026)
+
+Observed from the live site; check against the repo, since this was read from the public pages only.
+- Pages: index.html, training.html, excel-training.html, data-training.html, ai-training.html. The old .html Excel page is a noindex redirect to /excel-training/.
+- Homepage nav: Services, Training, Products, Why Us, Contact. Hero is generic ("Practical Data & AI for businesses ready to move").
+- No prices anywhere. HRD Corp Claimable badges are repeated, but the claim process has little detail; the copy says claims go through a registered training partner.
+- Contact uses a Gmail address. Client logos appear twice and the second set has no alt text.
+- The "Book a Free Consultation" buttons showed no link when read. Verify they work.
+- WhatsApp is the main CTA (wa.me/60166078728 with a prefilled message).
+
+## Tasks, in order
+
+**Phase 1 (do first)**
+1. Verify the "Book a Free Consultation" buttons work; fix if not.
+2. Rewrite the homepage hero (Iman headline, two CTAs: "Request a training quote" and "Book an Automation Sprint, RM4,999").
+3. Replace the services and products sections with two offer cards (price, scope, CTA).
+4. Add the prices from the rate card. HRD Corp training shows "Request a quote" only.
+5. Replace the Gmail address with an address on the company domain (ask the owner for it; do not invent one).
+6. Remove the duplicate logo set; add alt text to logos.
+7. Update the nav to: Training, Automation Sprint, Case Study, Contact.
+
+**Phase 2**
+8. New page: Spreadsheet Automation Sprint (scope block above, extras, RM4,999).
+9. New page: Iman case study (problem, what they tried, what fixed it, result, quote).
+10. New page: open cohorts (dates, seats, RM1,200, rules above).
+11. Bundle section (RM9,999).
+12. HRD Corp explainer: "what happens after you request a quote", step by step, accurate to the owner's registration status.
+13. Update links from old .html redirect URLs to final URLs.
+14. Update footer, title and meta (final wording after the SEO audit).
+
+**Phase 3**
+15. Apply the owner's SEO audit findings (not yet received).
+16. Write the WhatsApp prefill messages: one for training quotes (ask for number of people), one for the Sprint (ask for number of files and time the report takes).
+
+## Writing rules
+
+- Never invent numbers, clients, testimonials, dates or results. If a fact is missing, leave a clearly marked placeholder like `[CONFIRM: ...]` and list it for the owner.
+- The "5 seconds" figure must be defined precisely before it is published (whole workload, or a specific report refresh). Until then, do not state it as a general promise. Present it only as Iman's case-study result.
+- Do not promise the Iman result for the RM4,999 Sprint, which is a smaller job.
+- Get Iman's permission before naming them or using the figure. The named testimonial on the site is from "IMAN Media Group"; confirm it is the same client as Iman Publication.
+- Plain language for the Sprint (outcome first), not "data warehousing". Reserve "data warehouse" for the bigger follow-on project.
+- Training and Sprint have different buyers: HR or L&D (training) and finance, operations or owner (Sprint). One message covers both.
+- Default language is English. Provide Malay versions of social posts and headline copy when asked.
+- Stats on the site (10+ organisations trained, 100% recommended, 95% rated 4–5 stars) need a sample size or method line before more weight is put on them.
+
+## Open items (ask the owner)
+
+- Are open cohorts in person (KL or Selangor) or online, and what is the seat cap and first date?
+- Can cohort seats be claimed through HRD Corp, or are cohorts self-pay only? Until confirmed, label cohorts "self-pay" and send claim enquiries to the quote route.
+- Is there a RM3,000 per person open-cohort price for the 3-day programme, or single-day cohorts only?
+- Company-domain email address.
+- Final SEO audit results.
+- Exact definition of the Iman "5 seconds" result, and Iman's permission.
+- Monthly support retainer price (not set).
+
+## Channels (context for copy)
+
+Facebook is the only channel with real reach (about 8.5k followers, on a personal profile; a Facebook Page is planned). LinkedIn (company page and the founder's personal profile) is for buyer trust. Threads is low priority (repurpose only). WhatsApp Business closes sales. Success metric for the first 90 days: qualified WhatsApp enquiries per week.
