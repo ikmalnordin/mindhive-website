@@ -1350,6 +1350,130 @@ h3 {
   color: var(--slate);
 }
 
+/* --------------------------------------------------------------------------
+   Process Diagram (.process-diagram)
+   -------------------------------------------------------------------------- */
+.process-diagram {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  margin-top: 20px;
+  padding: 28px 24px;
+  border-radius: var(--radius-md);
+  background-color: var(--surface-alt);
+  border: 1px solid var(--border);
+}
+
+.process-diagram__sources {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.process-diagram__node {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  min-width: 92px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background-color: var(--surface);
+  border: 1px solid var(--border-strong);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--slate);
+  text-align: center;
+}
+
+.process-diagram__node .ico {
+  width: 20px;
+  height: 20px;
+  color: var(--brand-navy);
+}
+
+.process-diagram__node--center {
+  background-color: var(--amber-soft);
+  border-color: var(--amber);
+  color: var(--amber-text);
+}
+
+.process-diagram__node--center .ico {
+  color: var(--amber-text);
+}
+
+.process-diagram__node--off {
+  opacity: 0.55;
+}
+
+.process-diagram__arrow {
+  color: var(--border-strong);
+}
+
+.process-diagram__arrow .ico {
+  width: 16px;
+  height: 16px;
+}
+
+.process-diagram__arrow--down .ico {
+  transform: rotate(90deg);
+}
+
+.process-diagram__loop {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--amber-text);
+}
+
+.process-diagram__loop .ico {
+  width: 15px;
+  height: 15px;
+}
+
+.process-diagram__steps {
+  display: grid;
+  gap: 8px;
+  max-width: 460px;
+  font-size: 0.85rem;
+  color: var(--slate);
+}
+
+.process-diagram__steps li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  text-align: left;
+}
+
+.process-diagram__steps .ico {
+  width: 15px;
+  height: 15px;
+  color: var(--amber-text);
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+.process-diagram__compare {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+@media (max-width: 480px) {
+  .process-diagram__compare {
+    flex-direction: column;
+  }
+
+  .process-diagram__compare .process-diagram__arrow .ico {
+    transform: rotate(90deg);
+  }
+}
+
 .hero__facts {
   display: flex;
   flex-wrap: wrap;

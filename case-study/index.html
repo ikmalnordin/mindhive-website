@@ -68,6 +68,19 @@
     <symbol id="ico-spark" viewBox="0 0 24 24">
       <path d="M12 3l1.9 5.6L19.5 10.5l-5.6 1.9L12 18l-1.9-5.6L4.5 10.5l5.6-1.9L12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
     </symbol>
+    <symbol id="ico-file" viewBox="0 0 24 24">
+      <path d="M6 3h8l4 4v14H6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M14 3v4h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M9 12h6M9 15h6M9 18h3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="ico-user" viewBox="0 0 24 24">
+      <circle cx="12" cy="8" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M5 20c0-3.9 3.1-7 7-7s7 3.1 7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="ico-loop" viewBox="0 0 24 24">
+      <path d="M4 12a8 8 0 0 1 13.6-5.7M20 4v4h-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M20 12a8 8 0 0 1-13.6 5.7M4 20v-4h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
     <symbol id="ico-calendar" viewBox="0 0 24 24">
       <rect x="3.5" y="5" width="17" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/>
       <path d="M3.5 9.5h17M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
@@ -149,6 +162,27 @@
         <p class="card__desc">
           Iman Publication was running on many separate Excel files, with a month of tedious calculations behind every reporting cycle. The work was manual, repetitive, and tied up a person's time every single cycle.
         </p>
+
+        <!-- Illustrative diagram: exact file count is not a confirmed fact, shown here only to represent "many separate files". -->
+        <div class="process-diagram reveal">
+          <div class="process-diagram__sources">
+            <div class="process-diagram__node"><svg class="ico" aria-hidden="true"><use href="#ico-file"/></svg><span>Spreadsheet</span></div>
+            <div class="process-diagram__node"><svg class="ico" aria-hidden="true"><use href="#ico-file"/></svg><span>Spreadsheet</span></div>
+            <div class="process-diagram__node"><svg class="ico" aria-hidden="true"><use href="#ico-file"/></svg><span>Spreadsheet</span></div>
+            <div class="process-diagram__node"><svg class="ico" aria-hidden="true"><use href="#ico-file"/></svg><span>Spreadsheet</span></div>
+            <div class="process-diagram__node"><svg class="ico" aria-hidden="true"><use href="#ico-file"/></svg><span>Spreadsheet</span></div>
+          </div>
+          <span class="process-diagram__arrow process-diagram__arrow--down" aria-hidden="true"><svg class="ico"><use href="#ico-arrow"/></svg></span>
+          <div class="process-diagram__node process-diagram__node--center"><svg class="ico" aria-hidden="true"><use href="#ico-user"/></svg><span>Data Owner</span></div>
+          <span class="process-diagram__arrow process-diagram__arrow--down" aria-hidden="true"><svg class="ico"><use href="#ico-arrow"/></svg></span>
+          <div class="process-diagram__node"><svg class="ico" aria-hidden="true"><use href="#ico-table"/></svg><span>Master Sheet</span></div>
+          <span class="process-diagram__loop"><svg class="ico" aria-hidden="true"><use href="#ico-loop"/></svg>Repeats every reporting cycle</span>
+          <ul class="process-diagram__steps">
+            <li><svg class="ico" aria-hidden="true"><use href="#ico-check"/></svg><span>Copy-paste each file into the master sheet</span></li>
+            <li><svg class="ico" aria-hidden="true"><use href="#ico-check"/></svg><span>Re-check that references still point to the right cells</span></li>
+            <li><svg class="ico" aria-hidden="true"><use href="#ico-check"/></svg><span>Fix broken formulas and accidental changes by hand</span></li>
+          </ul>
+        </div>
       </div>
 
       <div class="card reveal" style="margin-bottom: 24px;">
@@ -158,6 +192,21 @@
         <p class="card__desc">
           Iman Publication started with Excel training, to help their team work faster inside the spreadsheets they already had. Training helped, but it didn't remove the underlying problem: the process itself was still manual, spread across many files, and dependent on someone running it by hand every cycle.
         </p>
+
+        <div class="process-diagram reveal">
+          <div class="process-diagram__sources">
+            <div class="process-diagram__node"><svg class="ico" aria-hidden="true"><use href="#ico-file"/></svg><span>Spreadsheet</span></div>
+            <div class="process-diagram__node"><svg class="ico" aria-hidden="true"><use href="#ico-file"/></svg><span>Spreadsheet</span></div>
+            <div class="process-diagram__node"><svg class="ico" aria-hidden="true"><use href="#ico-file"/></svg><span>Spreadsheet</span></div>
+            <div class="process-diagram__node"><svg class="ico" aria-hidden="true"><use href="#ico-file"/></svg><span>Spreadsheet</span></div>
+            <div class="process-diagram__node"><svg class="ico" aria-hidden="true"><use href="#ico-file"/></svg><span>Spreadsheet</span></div>
+          </div>
+          <span class="process-diagram__arrow process-diagram__arrow--down" aria-hidden="true"><svg class="ico"><use href="#ico-arrow"/></svg></span>
+          <div class="process-diagram__node process-diagram__node--center"><svg class="ico" aria-hidden="true"><use href="#ico-graduation"/></svg><span>Data Owner<br>+ Excel Training</span></div>
+          <span class="process-diagram__arrow process-diagram__arrow--down" aria-hidden="true"><svg class="ico"><use href="#ico-arrow"/></svg></span>
+          <div class="process-diagram__node"><svg class="ico" aria-hidden="true"><use href="#ico-table"/></svg><span>Master Sheet</span></div>
+          <span class="process-diagram__loop"><svg class="ico" aria-hidden="true"><use href="#ico-loop"/></svg>Faster at each step — but still every cycle, still one person</span>
+        </div>
       </div>
 
       <div class="card reveal" style="margin-bottom: 24px;">
@@ -167,6 +216,23 @@
         <p class="card__desc">
           Mindhive built Iman Publication a data warehouse, delivered in 3 months, that consolidated their Excel files into one automated process. We paired that with ongoing training and a monthly support retainer, so the system keeps working as their team and data change.
         </p>
+
+        <div class="process-diagram reveal">
+          <div class="process-diagram__sources">
+            <div class="process-diagram__node"><svg class="ico" aria-hidden="true"><use href="#ico-file"/></svg><span>Spreadsheet</span></div>
+            <div class="process-diagram__node"><svg class="ico" aria-hidden="true"><use href="#ico-file"/></svg><span>Spreadsheet</span></div>
+            <div class="process-diagram__node"><svg class="ico" aria-hidden="true"><use href="#ico-file"/></svg><span>Spreadsheet</span></div>
+            <div class="process-diagram__node"><svg class="ico" aria-hidden="true"><use href="#ico-file"/></svg><span>Spreadsheet</span></div>
+            <div class="process-diagram__node"><svg class="ico" aria-hidden="true"><use href="#ico-file"/></svg><span>Spreadsheet</span></div>
+          </div>
+          <span class="process-diagram__arrow process-diagram__arrow--down" aria-hidden="true"><svg class="ico"><use href="#ico-arrow"/></svg></span>
+          <div class="process-diagram__node"><svg class="ico" aria-hidden="true"><use href="#ico-spark"/></svg><span>Automated Pipeline</span></div>
+          <span class="process-diagram__arrow process-diagram__arrow--down" aria-hidden="true"><svg class="ico"><use href="#ico-arrow"/></svg></span>
+          <div class="process-diagram__node process-diagram__node--center"><svg class="ico" aria-hidden="true"><use href="#ico-database"/></svg><span>Data Warehouse</span></div>
+          <span class="process-diagram__arrow process-diagram__arrow--down" aria-hidden="true"><svg class="ico"><use href="#ico-arrow"/></svg></span>
+          <div class="process-diagram__node"><svg class="ico" aria-hidden="true"><use href="#ico-check"/></svg><span>Report, Ready</span></div>
+          <span class="process-diagram__loop"><svg class="ico" aria-hidden="true"><use href="#ico-check"/></svg>Runs on its own, no manual rebuild — backed by ongoing training &amp; monthly support</span>
+        </div>
       </div>
 
       <div class="card reveal">
@@ -176,7 +242,16 @@
         <p class="card__desc">
           Their month-long reporting workload no longer needs a person to run it by hand.
         </p>
-        <p class="card__desc" style="margin-top: 10px; font-size: 0.85rem; opacity: 0.75;">
+
+        <div class="process-diagram reveal">
+          <div class="process-diagram__compare">
+            <div class="process-diagram__node process-diagram__node--off"><svg class="ico" aria-hidden="true"><use href="#ico-user"/></svg><span>Before<br>Manual, every cycle, one person required</span></div>
+            <span class="process-diagram__arrow" aria-hidden="true"><svg class="ico"><use href="#ico-arrow"/></svg></span>
+            <div class="process-diagram__node process-diagram__node--center"><svg class="ico" aria-hidden="true"><use href="#ico-check"/></svg><span>After<br>Automated, runs on its own</span></div>
+          </div>
+        </div>
+
+        <p class="card__desc" style="margin-top: 14px; font-size: 0.85rem; opacity: 0.75;">
           [CONFIRM: exact definition of the result — whole workload or a specific report refresh — and Iman's permission, before stating this as a specific figure such as "5 seconds."]
         </p>
       </div>
