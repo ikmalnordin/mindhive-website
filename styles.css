@@ -1717,7 +1717,7 @@ h3 {
   .foot__grid,
   .testimonial-grid,
   .course-level__grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .testimonial-feature {
@@ -1750,6 +1750,11 @@ h3 {
 
   .hero {
     padding: 44px 0 40px;
+  }
+
+  .btn {
+    white-space: normal;
+    text-align: center;
   }
 
   .stats {
