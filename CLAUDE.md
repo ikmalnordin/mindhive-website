@@ -11,7 +11,7 @@ Mindhive (mindhive.my, Kuala Lumpur and Selangor) helps Malaysian teams escape E
 ### Core message
 - Umbrella line: "We fix Excel overload: train your team, or automate the process."
 - Lead story: Iman Publication, "From a month of Excel work to 5 seconds."
-- Use "Mindhive Malaysia" (not "Mindhive" alone) in titles and descriptors. Other companies are called Mindhive, so the bare name does not rank well.
+- Use "Mindhive Intelligence" (not "Mindhive" alone) in titles and descriptors. Other companies are called Mindhive, so the bare name does not rank well.
 
 ### The two offers
 1. **Excel Skills Training** (basic to advanced; three levels: Foundations, Intermediate, Advanced)
