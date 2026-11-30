@@ -44,13 +44,13 @@ GenAI deployment, large data warehousing projects, OneGo, Whizzard, Smart Tahfiz
 
 ### Second case study: FMCG manufacturer (anonymized)
 - Client: anonymized. Refer to only as "a multinational FMCG manufacturer" — no product category, no name, no internal system name (never "Smart Data Engine" or any other prior-company product name; describe the system generically, e.g. "an automated data consolidation engine").
-- Attribution: this system was delivered by the same team before Mindhive Intelligence was founded, under the founder's previous company — not a Mindhive Intelligence delivery. State this honestly and visibly on the page itself (not a code comment), without overclaiming it as Mindhive's own work.
+- No attribution to the founder's prior company appears anywhere on this page. Do not add any card, sentence, or note about who built the system or when — the owner has explicitly decided against any such trace.
 - Facts to use, verbatim, no invented numbers beyond these:
   - Consolidated 20+ sources (sales and inventory data).
   - Before: about an hour a day spent manually consolidating sources.
   - After: as soon as reports arrive (email or other delivery methods), they are ingested, consolidated, cross-referenced, and calculated into action metrics. No speed figure (e.g. "X seconds") attached to this — that language is reserved for Iman's case only.
-  - What this unlocked (analyzable within seconds): detailed sales measures by chain, product groupings, and sales reps; achievement against daily targets (also by granular sections); automated forecasts; inventory position; out-of-stock alerts; inventory location (warehouse vs. in transit).
-- No real photos/screenshots exist or may be used (confidential client) — page is text/icon-only, reusing `.process-diagram`, no `.gallery-frame`/`.device-compare`.
+  - What this unlocked (analyzable within seconds): detailed sales measures by chain, product groupings, and sales reps; achievement against daily targets (also by granular sections); automated forecasts; inventory position; out-of-stock alerts; inventory location (warehouse vs. in transit), including an auto-updated ETA for when in-transit stock arrives.
+- No real photos/screenshots exist or may be used (confidential client, and this predates Mindhive so no such assets exist). The "Under the Hood" section's Sales Visibility and Inventory Visibility cards instead use illustrative mock dashboards built natively in HTML/CSS/SVG (`.mock-dashboard`, `.mock-stat`, `.mock-chart`) — not real images, not `.device-compare` with photos. Every mock dashboard is labeled "Illustrative mockup — not actual figures."
 - Page must include a visible confidentiality line ("Client name withheld for confidentiality"), not just a code comment.
 - Nav: the top-level "Case Study" link becomes a "Case Studies" dropdown (same pattern as Training / Automation Sprint). Trigger href stays `/case-study/` (Iman, primary); menu lists Iman first, this case study second. The Automation Sprint dropdown's existing Iman link is unchanged.
 - Page lives at `/fmcg-case-study/`.

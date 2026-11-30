@@ -62,6 +62,11 @@
     <symbol id="ico-check" viewBox="0 0 20 20">
       <path d="M5 10.4l3.2 3.1L15 6.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
     </symbol>
+    <symbol id="ico-alert" viewBox="0 0 24 24">
+      <path d="M12 3.5 22 20.5H2L12 3.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M12 10v4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="12" cy="17.3" r="1" fill="currentColor"/>
+    </symbol>
     <symbol id="ico-spark" viewBox="0 0 24 24">
       <path d="M12 3l1.9 5.6L19.5 10.5l-5.6 1.9L12 18l-1.9-5.6L4.5 10.5l5.6-1.9L12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
     </symbol>
@@ -209,15 +214,6 @@
 
       <div class="card reveal" style="margin-bottom: 24px;">
         <div class="card__top">
-          <span class="card__num">Delivered Before Mindhive</span>
-        </div>
-        <p class="card__desc">
-          Our team delivered a sales and inventory consolidation and automation system for this multinational FMCG manufacturer — before Mindhive Intelligence was founded, under the founder's previous company, not as a Mindhive Intelligence delivery. The client's name is withheld for confidentiality, and the system is described here only in general terms.
-        </p>
-      </div>
-
-      <div class="card reveal" style="margin-bottom: 24px;">
-        <div class="card__top">
           <span class="card__num">What Fixed It</span>
         </div>
         <p class="card__desc">
@@ -270,7 +266,7 @@
         </span>
         <h2>What the team could see, within seconds.</h2>
         <p class="lead">
-          No screenshots are shown here — this client's data and dashboards stay confidential. Here's what became analyzable as soon as reports landed.
+          Illustrative mockups below show the kind of visibility this unlocked — not the client's actual data.
         </p>
       </div>
 
@@ -283,6 +279,55 @@
           <li><svg class="ico" aria-hidden="true"><use href="#ico-check"/></svg><span>Achievement against daily targets, broken down by granular sections</span></li>
           <li><svg class="ico" aria-hidden="true"><use href="#ico-check"/></svg><span>Automated forecasts</span></li>
         </ul>
+
+        <div class="mock-dashboard reveal">
+          <div class="mock-stat-row">
+            <div class="mock-stat">
+              <span class="mock-stat__label">Chain A</span>
+              <div class="mock-stat__bar"><div class="mock-stat__bar-fill" style="width: 80%;"></div></div>
+            </div>
+            <div class="mock-stat">
+              <span class="mock-stat__label">Chain B</span>
+              <div class="mock-stat__bar"><div class="mock-stat__bar-fill" style="width: 55%;"></div></div>
+            </div>
+            <div class="mock-stat">
+              <span class="mock-stat__label">Chain C</span>
+              <div class="mock-stat__bar"><div class="mock-stat__bar-fill" style="width: 65%;"></div></div>
+            </div>
+            <div class="mock-stat">
+              <span class="mock-stat__label">Product Group X</span>
+              <div class="mock-stat__bar"><div class="mock-stat__bar-fill" style="width: 40%;"></div></div>
+            </div>
+          </div>
+
+          <div class="mock-chart">
+            <svg class="mock-chart__svg" viewBox="0 0 480 200" role="img" aria-label="Illustrative chart: cumulative sales target reaching 100% by month end, with cumulative actual sales trailing below it">
+              <line x1="40" y1="160" x2="460" y2="160" stroke="var(--border)" stroke-width="1"/>
+              <line x1="40" y1="90" x2="460" y2="90" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4"/>
+              <line x1="40" y1="20" x2="460" y2="20" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4"/>
+              <text x="34" y="164" font-size="10" fill="var(--muted)" text-anchor="end">0%</text>
+              <text x="34" y="94" font-size="10" fill="var(--muted)" text-anchor="end">50%</text>
+              <text x="34" y="24" font-size="10" fill="var(--muted)" text-anchor="end">100%</text>
+
+              <path d="M40,160 L145,125 L250,90 L355,55 L460,20" fill="none" stroke="var(--brand-teal)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M40,160 L145,139 L250,115 L355,93 L460,69" fill="none" stroke="var(--amber)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="460" cy="20" r="4" fill="var(--brand-teal)"/>
+              <circle cx="460" cy="69" r="4" fill="var(--amber)"/>
+
+              <text x="40" y="178" font-size="10" fill="var(--muted)" text-anchor="middle">Start</text>
+              <text x="145" y="178" font-size="10" fill="var(--muted)" text-anchor="middle">Week 1</text>
+              <text x="250" y="178" font-size="10" fill="var(--muted)" text-anchor="middle">Week 2</text>
+              <text x="355" y="178" font-size="10" fill="var(--muted)" text-anchor="middle">Week 3</text>
+              <text x="460" y="178" font-size="10" fill="var(--muted)" text-anchor="middle">Week 4</text>
+            </svg>
+            <div class="mock-chart__legend">
+              <span class="mock-chart__legend-item"><span class="mock-chart__swatch mock-chart__swatch--target"></span>Cumulative target</span>
+              <span class="mock-chart__legend-item"><span class="mock-chart__swatch mock-chart__swatch--actual"></span>Cumulative actual</span>
+            </div>
+          </div>
+
+          <p class="device-compare__caption" style="margin-top: 14px;">Illustrative mockup — not actual figures.</p>
+        </div>
       </div>
 
       <div class="card reveal">
@@ -292,8 +337,36 @@
         <ul class="process-diagram__steps" style="max-width: none;">
           <li><svg class="ico" aria-hidden="true"><use href="#ico-check"/></svg><span>Inventory position</span></li>
           <li><svg class="ico" aria-hidden="true"><use href="#ico-check"/></svg><span>Out-of-stock alerts</span></li>
-          <li><svg class="ico" aria-hidden="true"><use href="#ico-check"/></svg><span>Inventory location — whether in the warehouse or still in transit</span></li>
+          <li><svg class="ico" aria-hidden="true"><use href="#ico-check"/></svg><span>Inventory location — whether in the warehouse or still in transit, and when in-transit stock would be available</span></li>
         </ul>
+
+        <div class="mock-dashboard reveal">
+          <div class="mock-stat-row">
+            <div class="mock-stat">
+              <span class="mock-stat__label">Stock Level vs. Reorder Point</span>
+              <div class="mock-stat__bar"><div class="mock-stat__bar-fill" style="width: 72%;"></div></div>
+            </div>
+          </div>
+
+          <div class="mock-dashboard__alerts">
+            <span class="badge badge--warn"><svg class="ico" aria-hidden="true"><use href="#ico-alert"/></svg>SKU — Chain A</span>
+            <span class="badge badge--warn"><svg class="ico" aria-hidden="true"><use href="#ico-alert"/></svg>SKU — Chain C</span>
+          </div>
+
+          <div class="mock-stat-row">
+            <div class="mock-stat">
+              <span class="mock-stat__label">Warehouse</span>
+              <div class="mock-stat__bar"><div class="mock-stat__bar-fill" style="width: 65%;"></div></div>
+            </div>
+            <div class="mock-stat">
+              <span class="mock-stat__label">In Transit</span>
+              <div class="mock-stat__bar"><div class="mock-stat__bar-fill" style="width: 35%;"></div></div>
+              <span class="mock-stat__note">In the real system, this updates automatically as new transit reports arrive.</span>
+            </div>
+          </div>
+
+          <p class="device-compare__caption">Illustrative mockup — not actual figures.</p>
+        </div>
       </div>
     </div>
   </section>

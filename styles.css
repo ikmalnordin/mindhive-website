@@ -50,6 +50,9 @@
   --badge-text: #145A32;
   --badge-green-bg: #DCFCE7;
   --badge-green-text: #15803D;
+  --badge-warn-bg: #FEF2F2;
+  --badge-warn-border: #FECACA;
+  --badge-warn-text: #B91C1C;
 
   /* Typography */
   --font-display: "Space Grotesk", system-ui, -apple-system, sans-serif;
@@ -688,6 +691,12 @@ h3 {
   background-color: rgba(189, 226, 202, 0.14);
   border-color: rgba(189, 226, 202, 0.3);
   color: #B4E6C5;
+}
+
+.badge--warn {
+  background-color: var(--badge-warn-bg);
+  border-color: var(--badge-warn-border);
+  color: var(--badge-warn-text);
 }
 
 .badge-seal {
@@ -1525,6 +1534,106 @@ h3 {
   font-size: 0.8rem;
   color: var(--slate);
   text-align: center;
+}
+
+/* --------------------------------------------------------------------------
+   Illustrative Mock Dashboards (.mock-dashboard) — native HTML/CSS/SVG
+   stand-ins for real product screenshots on confidential case studies
+   -------------------------------------------------------------------------- */
+.mock-dashboard {
+  margin-top: 20px;
+}
+
+.mock-stat-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.mock-stat {
+  padding: 14px 16px;
+  border-radius: var(--radius-sm);
+  background-color: var(--surface-alt);
+  border: 1px solid var(--border);
+}
+
+.mock-stat__label {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--slate);
+  margin-bottom: 10px;
+}
+
+.mock-stat__bar {
+  height: 8px;
+  border-radius: var(--radius-pill);
+  background-color: var(--border);
+  overflow: hidden;
+}
+
+.mock-stat__bar-fill {
+  height: 100%;
+  border-radius: var(--radius-pill);
+  background: var(--grad-brand);
+}
+
+.mock-stat__note {
+  display: block;
+  margin-top: 10px;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.mock-chart {
+  padding: 18px 20px;
+  border-radius: var(--radius-sm);
+  background-color: var(--surface-alt);
+  border: 1px solid var(--border);
+}
+
+.mock-chart__svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.mock-chart__legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 12px;
+}
+
+.mock-chart__legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.8rem;
+  color: var(--slate);
+}
+
+.mock-chart__swatch {
+  display: inline-block;
+  width: 14px;
+  height: 3px;
+  border-radius: 2px;
+}
+
+.mock-chart__swatch--target {
+  background-color: var(--brand-teal);
+}
+
+.mock-chart__swatch--actual {
+  background-color: var(--amber);
+}
+
+.mock-dashboard__alerts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
 }
 
 .testimonial-card__logo {
