@@ -44,6 +44,9 @@
       <rect x="3.5" y="5" width="17" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/>
       <path d="M3.5 9.5h17M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
     </symbol>
+    <symbol id="ico-chevron" viewBox="0 0 20 20">
+      <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
   </defs>
 </svg>
 
@@ -59,7 +62,16 @@
     <nav class="nav__links" id="navlinks" aria-label="Primary">
       <a class="nav__link" href="/training/">Training</a>
       <a class="nav__link" href="/automation-sprint/">Automation Sprint</a>
-      <a class="nav__link" href="/case-study/">Case Study</a>
+      <div class="nav__dropdown">
+        <a class="nav__link nav__link--trigger" href="/case-study/" aria-haspopup="true" aria-expanded="false">
+          Case Studies
+          <svg class="ico ico--caret" aria-hidden="true"><use href="#ico-chevron"/></svg>
+        </a>
+        <div class="nav__dropdown-menu">
+          <a href="/case-study/">Iman Publication Case Study</a>
+          <a href="/fmcg-case-study/">FMCG Automation Case Study</a>
+        </div>
+      </div>
       <a class="nav__link" href="/#contact">Contact</a>
     </nav>
 
@@ -141,6 +153,7 @@
         <ul class="foot__list">
           <li><a href="/automation-sprint/">Spreadsheet Automation Sprint</a></li>
           <li><a href="/case-study/">Case Study: Iman Publication</a></li>
+          <li><a href="/fmcg-case-study/">Case Study: FMCG Automation</a></li>
         </ul>
       </div>
 

@@ -42,6 +42,19 @@ Mindhive (mindhive.my, Kuala Lumpur and Selangor) helps Malaysian teams escape E
 ### Parked (remove from main nav and homepage, keep pages live for search, handle enquiries by quote)
 GenAI deployment, large data warehousing projects, OneGo, Whizzard, Smart Tahfiz, the Data and AI training tracks. Keep Hikmah Tech (tanyalahustaz.com) as a single "also built" proof line, not a main offer.
 
+### Second case study: FMCG manufacturer (anonymized)
+- Client: anonymized. Refer to only as "a multinational FMCG manufacturer" — no product category, no name, no internal system name (never "Smart Data Engine" or any other prior-company product name; describe the system generically, e.g. "an automated data consolidation engine").
+- Attribution: this system was delivered by the same team before Mindhive Intelligence was founded, under the founder's previous company — not a Mindhive Intelligence delivery. State this honestly and visibly on the page itself (not a code comment), without overclaiming it as Mindhive's own work.
+- Facts to use, verbatim, no invented numbers beyond these:
+  - Consolidated 20+ sources (sales and inventory data).
+  - Before: about an hour a day spent manually consolidating sources.
+  - After: as soon as reports arrive (email or other delivery methods), they are ingested, consolidated, cross-referenced, and calculated into action metrics. No speed figure (e.g. "X seconds") attached to this — that language is reserved for Iman's case only.
+  - What this unlocked (analyzable within seconds): detailed sales measures by chain, product groupings, and sales reps; achievement against daily targets (also by granular sections); automated forecasts; inventory position; out-of-stock alerts; inventory location (warehouse vs. in transit).
+- No real photos/screenshots exist or may be used (confidential client) — page is text/icon-only, reusing `.process-diagram`, no `.gallery-frame`/`.device-compare`.
+- Page must include a visible confidentiality line ("Client name withheld for confidentiality"), not just a code comment.
+- Nav: the top-level "Case Study" link becomes a "Case Studies" dropdown (same pattern as Training / Automation Sprint). Trigger href stays `/case-study/` (Iman, primary); menu lists Iman first, this case study second. The Automation Sprint dropdown's existing Iman link is unchanged.
+- Page lives at `/fmcg-case-study/`.
+
 ## Website state (as of 29 Nov 2026)
 
 Observed from the live site; check against the repo, since this was read from the public pages only.
