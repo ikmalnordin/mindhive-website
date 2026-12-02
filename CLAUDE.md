@@ -17,7 +17,10 @@ Mindhive (mindhive.my, Kuala Lumpur and Selangor) helps Malaysian teams escape E
 1. **Excel Skills Training** (basic to advanced; three levels: Foundations, Intermediate, Advanced)
 2. **Spreadsheet Automation Sprint**
 
-### Rate card
+### Pricing display
+No prices appear anywhere on the site, for either offer. Every price-bearing line (hero CTAs, offer cards, rate card bullets, FAQ, bundle section, WhatsApp prefilled messages) reads as scope-only or "Request a quote" instead of a number. This applies to training (open cohort, private self-pay, HRD Corp, 3-day programme) and the Automation Sprint (base price and the RM2,000 extras) alike.
+
+### Rate card (internal reference only — do not publish these figures on the site)
 | Offer | Price |
 |---|---|
 | Open cohort training (scheduled dates, mixed companies) | RM1,200 per person per day; runs only if at least 5 people register |
@@ -56,18 +59,18 @@ Observed from the live site; check against the repo, since this was read from th
 
 **Phase 1 (do first)**
 1. Verify the "Book a Free Consultation" buttons work; fix if not.
-2. Rewrite the homepage hero (Iman headline, two CTAs: "Request a training quote" and "Book an Automation Sprint, RM4,999").
-3. Replace the services and products sections with two offer cards (price, scope, CTA).
-4. Add the prices from the rate card. HRD Corp training shows "Request a quote" only.
+2. Rewrite the homepage hero (Iman headline, two CTAs: "Request a training quote" and "Book an Automation Sprint").
+3. Replace the services and products sections with two offer cards (scope, CTA — no price).
+4. No prices on the site. Every offer, including HRD Corp training, shows "Request a quote" only.
 5. Replace the Gmail address with an address on the company domain (ask the owner for it; do not invent one).
 6. Remove the duplicate logo set; add alt text to logos.
 7. Update the nav to: Training, Automation Sprint, Case Study, Contact.
 
 **Phase 2**
-8. New page: Spreadsheet Automation Sprint (scope block above, extras, RM4,999).
+8. New page: Spreadsheet Automation Sprint (scope block above, extras — no price).
 9. New page: Iman case study (problem, what they tried, what fixed it, result, quote).
-10. New page: open cohorts (dates, seats, RM1,200, rules above).
-11. Bundle section (RM9,999).
+10. New page: open cohorts (dates, seats, rules above — no price).
+11. Bundle section (no price).
 12. HRD Corp explainer: "what happens after you request a quote", step by step, accurate to the owner's registration status.
 13. Update links from old .html redirect URLs to final URLs.
 14. Update footer, title and meta (final wording after the SEO audit).
