@@ -2697,3 +2697,150 @@ h3 {
     transition: none;
   }
 }
+
+/* ==========================================================================
+   Free Excel Health Check tool
+   ========================================================================== */
+
+.ehc-drop {
+  border: 2px dashed var(--border-strong);
+  border-radius: var(--radius-md);
+  padding: 48px 24px;
+  text-align: center;
+  cursor: pointer;
+  color: var(--slate);
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.ehc-drop:hover,
+.ehc-drop:focus-visible {
+  border-color: var(--amber);
+  background-color: var(--amber-soft);
+}
+
+.ehc-drop.is-dragover {
+  border-color: var(--amber);
+  background-color: var(--amber-soft);
+}
+
+.ehc-drop .ico {
+  color: var(--amber);
+  margin-bottom: 8px;
+}
+
+.ehc-drop__title {
+  font-weight: 600;
+  color: var(--ink);
+  margin: 4px 0 2px;
+}
+
+.ehc-drop__sub {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin: 0;
+}
+
+.ehc-status {
+  margin-top: 16px;
+  font-size: 0.95rem;
+  color: var(--slate);
+}
+
+.ehc-status--error {
+  color: #B91C1C;
+}
+
+.ehc-results {
+  margin-top: 24px;
+}
+
+.ehc-summary {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 12px;
+}
+
+.ehc-summary__item {
+  display: flex;
+  flex-direction: column;
+}
+
+.ehc-summary__num {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.ehc-takeaway {
+  font-weight: 500;
+  color: var(--ink);
+  background: var(--surface-alt);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  margin-bottom: 20px;
+}
+
+.ehc-sheet {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+.ehc-sheet summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 14px 16px;
+  font-weight: 600;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  background: var(--surface-alt);
+}
+
+.ehc-sheet summary::-webkit-details-marker {
+  display: none;
+}
+
+.ehc-sheet[open] summary .ico {
+  transform: rotate(180deg);
+}
+
+.ehc-sheet__body {
+  padding: 16px;
+  display: grid;
+  gap: 16px;
+}
+
+.ehc-cat h4 {
+  margin: 0 0 6px;
+  font-size: 0.95rem;
+  color: var(--ink);
+}
+
+.ehc-cat--clean p {
+  color: var(--muted);
+  margin: 0;
+}
+
+.ehc-cat__list {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--slate);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.ehc-note,
+.ehc-disclaimer {
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin-top: 16px;
+}
+
+.ehc-empty {
+  color: var(--muted);
+}

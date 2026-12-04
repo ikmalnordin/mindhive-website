@@ -79,6 +79,9 @@ Observed from the live site; check against the repo, since this was read from th
 15. Apply the owner's SEO audit findings (not yet received).
 16. Write the WhatsApp prefill messages: one for training quotes (ask for number of people), one for the Sprint (ask for number of files and time the report takes).
 
+**New addition (agreed 4 Dec 2026): Free Excel Health Check tool**
+17. New page `/excel-health-check/`: a free tool where a visitor uploads an Excel/CSV file and the page automatically flags problems with it — untidy format (merged cells, duplicate/blank headers, inconsistent row lengths), missing data (blank cells by column), and inconsistencies (mixed data types in a column, duplicate rows, numbers stored as text, stray whitespace). Client-side only: the file is parsed in the visitor's browser (SheetJS) and never uploaded to a server, so this needs no backend and raises no data-handling question. No score or stat is invented — it only reports counts found in the visitor's own file. Scope stays light: flag issues, don't try to auto-fix them. The results page is also a lead-in to the two offers: issues found point to the Automation Sprint ("request a quote"), and a "want to catch these yourself" line points to Excel Skills Training. Link it from the Automation Sprint nav dropdown and footer column, and from the sitemap.
+
 ## Writing rules
 
 - Never invent numbers, clients, testimonials, dates or results. If a fact is missing, leave a clearly marked placeholder like `[CONFIRM: ...]` and list it for the owner.
