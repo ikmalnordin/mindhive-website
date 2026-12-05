@@ -45,6 +45,19 @@ No prices appear anywhere on the site, for either offer. Every price-bearing lin
 ### Parked (remove from main nav and homepage, keep pages live for search, handle enquiries by quote)
 GenAI deployment, large data warehousing projects, OneGo, Whizzard, Smart Tahfiz, the Data and AI training tracks. Keep Hikmah Tech (tanyalahustaz.com) as a single "also built" proof line, not a main offer.
 
+### Second case study: FMCG manufacturer (anonymized)
+- Client: anonymized. Refer to only as "a multinational FMCG manufacturer" — no product category, no name, no internal system name (never "Smart Data Engine" or any other prior-company product name; describe the system generically, e.g. "an automated data consolidation engine").
+- No attribution to the founder's prior company appears anywhere on this page. Do not add any card, sentence, or note about who built the system or when — the owner has explicitly decided against any such trace.
+- Facts to use, verbatim, no invented numbers beyond these:
+  - Consolidated 20+ sources (sales and inventory data).
+  - Before: about an hour a day spent manually consolidating sources.
+  - After: as soon as reports arrive (email or other delivery methods), they are ingested, consolidated, cross-referenced, and calculated into action metrics. Data cleaned within seconds gives real-time visibility across hundreds of sales outlets. This qualitative "within seconds" framing is owner-approved for this case study specifically — it is not the same as a precise headline figure; Iman's specific "5 seconds" result stays reserved for Iman's case only and must not be used here.
+  - What this unlocked (analyzable within seconds): detailed sales measures by chain, product groupings, and sales reps; achievement against daily targets (also by granular sections); automated forecasts; inventory position; out-of-stock alerts; inventory location (warehouse vs. in transit), including an auto-updated ETA for when in-transit stock arrives.
+- No real client photos/screenshots exist or may be used (confidential client, and this predates Mindhive so no such assets exist). The "Under the Hood" section's Sales Visibility and Inventory Visibility cards use illustrative mock dashboards built natively in HTML/CSS/SVG (`.mock-dashboard`, `.mock-stat`, `.mock-chart`, `.mock-table`) with two generic, non-identifying stock-style images (`grocery.jpg`, `tissue.jpg` — a shopping-cart logo and a tissue-box photo, neither naming a real brand) standing in for a chain logo and a product photo, plus illustrative numeric figures (stat tiles, and three Month/Quarter/Half-Year product tables). None of this is real client data. Every mock dashboard is labeled "Illustrative mockup — not actual figures."
+- Page must include a visible confidentiality line ("Client name withheld for confidentiality"), not just a code comment.
+- Nav/footer: unchanged everywhere else on the site — no "Case Studies" dropdown, no footer link rollout. This page uses the same plain "Case Study" nav link (→ `/case-study/`, Iman) as every other page, and lists itself in its own footer only. The only place this page is linked from is the homepage: a line "Read the FMCG automation case study" directly under the existing "Read the Iman Publication case study" line in the Spreadsheet Automation Sprint card.
+- Page lives at `/fmcg-case-study/`.
+
 ## Website state (as of 29 Nov 2026)
 
 Observed from the live site; check against the repo, since this was read from the public pages only.
