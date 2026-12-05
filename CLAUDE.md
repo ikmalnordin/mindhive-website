@@ -17,6 +17,12 @@ Mindhive (mindhive.my, Kuala Lumpur and Selangor) helps Malaysian teams escape E
 1. **Excel Skills Training** (basic to advanced; three levels: Foundations, Intermediate, Advanced)
 2. **Spreadsheet Automation Sprint**
 
+### Top nav structure
+Three items only: **Training, Spreadsheet Automation, Contact**. No standalone "Case Study" link.
+- Training dropdown: Training Hub, Excel Skills Training, Open Cohorts, HRD Corp Claims.
+- Spreadsheet Automation dropdown (trigger links to `/automation-sprint/`): Spreadsheet Automation Sprint, Iman Publication Case Study, FMCG Automation Case Study — in that order.
+- `404.html` keeps its simpler, dropdown-less nav (predates the full redesign): Training, Spreadsheet Automation (label only, same link), Contact — no Case Study link there; case studies stay reachable via the homepage and every other page's dropdown.
+
 ### Pricing display
 No prices appear anywhere on the site, for either offer. Every price-bearing line (hero CTAs, offer cards, rate card bullets, FAQ, bundle section, WhatsApp prefilled messages) reads as scope-only or "Request a quote" instead of a number. This applies to training (open cohort, private self-pay, HRD Corp, 3-day programme) and the Automation Sprint (base price and the RM2,000 extras) alike.
 
@@ -55,7 +61,7 @@ GenAI deployment, large data warehousing projects, OneGo, Whizzard, Smart Tahfiz
   - What this unlocked (analyzable within seconds): detailed sales measures by chain, product groupings, and sales reps; achievement against daily targets (also by granular sections); automated forecasts; inventory position; out-of-stock alerts; inventory location (warehouse vs. in transit), including an auto-updated ETA for when in-transit stock arrives.
 - No real client photos/screenshots exist or may be used (confidential client, and this predates Mindhive so no such assets exist). The "Under the Hood" section's Sales Visibility and Inventory Visibility cards use illustrative mock dashboards built natively in HTML/CSS/SVG (`.mock-dashboard`, `.mock-stat`, `.mock-chart`, `.mock-table`) with two generic, non-identifying stock-style images (`grocery.jpg`, `tissue.jpg` — a shopping-cart logo and a tissue-box photo, neither naming a real brand) standing in for a chain logo and a product photo, plus illustrative numeric figures (stat tiles, and three Month/Quarter/Half-Year product tables). None of this is real client data. Every mock dashboard is labeled "Illustrative mockup — not actual figures."
 - Page must include a visible confidentiality line ("Client name withheld for confidentiality"), not just a code comment.
-- Nav/footer: unchanged everywhere else on the site — no "Case Studies" dropdown, no footer link rollout. This page uses the same plain "Case Study" nav link (→ `/case-study/`, Iman) as every other page, and lists itself in its own footer only. The only place this page is linked from is the homepage: a line "Read the FMCG automation case study" directly under the existing "Read the Iman Publication case study" line in the Spreadsheet Automation Sprint card.
+- Nav: see "Top nav structure" below — this page is reached from the Spreadsheet Automation dropdown and from a line "Read the FMCG automation case study" directly under the existing "Read the Iman Publication case study" line in the homepage's Spreadsheet Automation Sprint card. Footer is untouched (lists itself only, same as every other page lists itself in its own footer).
 - Page lives at `/fmcg-case-study/`.
 
 ## Website state (as of 29 Nov 2026)
