@@ -266,7 +266,7 @@
         </span>
         <h2>What the team could see, within seconds.</h2>
         <p class="lead">
-          Illustrative mockups below show the kind of visibility this unlocked — not the client's actual data.
+          Data cleaned within seconds allows real-time visibility into sales and inventory across hundreds of sales outlets. Note: data shown is for illustration purposes only.
         </p>
       </div>
 
@@ -290,26 +290,29 @@
           <div class="mock-stat-row" style="grid-template-columns: repeat(3, minmax(0, 1fr));">
             <div class="mock-stat">
               <span class="mock-stat__label">Total</span>
+              <span class="mock-stat__value">RM 177,100</span>
               <div class="mock-stat__bar"><div class="mock-stat__bar-fill" style="width: 70%;"></div></div>
             </div>
             <div class="mock-stat">
               <span class="mock-stat__label">Against Target</span>
-              <div class="mock-stat__bar"><div class="mock-stat__bar-fill" style="width: 82%;"></div></div>
+              <span class="mock-stat__value">93%</span>
+              <div class="mock-stat__bar"><div class="mock-stat__bar-fill" style="width: 93%;"></div></div>
             </div>
             <div class="mock-stat">
               <span class="mock-stat__label">Run Rate</span>
-              <div class="mock-stat__bar"><div class="mock-stat__bar-fill" style="width: 58%;"></div></div>
+              <span class="mock-stat__value">88%</span>
+              <div class="mock-stat__bar"><div class="mock-stat__bar-fill" style="width: 88%;"></div></div>
             </div>
           </div>
 
           <div class="mock-placeholder-row">
-            <div class="mock-placeholder">
-              <svg class="ico" aria-hidden="true"><use href="#ico-file"/></svg>
-              Chain Logo
+            <div class="mock-photo">
+              <div class="gallery-frame"><img src="grocery.jpg" width="550" height="550" alt="Illustrative chain logo placeholder" loading="lazy" decoding="async"></div>
+              <p class="device-compare__caption">Chain</p>
             </div>
-            <div class="mock-placeholder">
-              <svg class="ico" aria-hidden="true"><use href="#ico-file"/></svg>
-              Product Photo
+            <div class="mock-photo">
+              <div class="gallery-frame"><img src="tissue.jpg" width="474" height="331" alt="Illustrative product photo placeholder" loading="lazy" decoding="async"></div>
+              <p class="device-compare__caption">Product</p>
             </div>
           </div>
 
@@ -337,10 +340,59 @@
             </svg>
           </div>
 
-          <div class="prod-tabs" role="tablist" style="margin-top: 16px; margin-bottom: 0;">
-            <span class="prod-tab" role="tab" aria-selected="true">Current Month</span>
-            <span class="prod-tab" role="tab" aria-selected="false">Current Quarter</span>
-            <span class="prod-tab" role="tab" aria-selected="false">Current Half-Year</span>
+          <div class="prod-tabs" role="tablist" style="margin-top: 16px; margin-bottom: 16px;">
+            <button type="button" class="prod-tab" role="tab" aria-selected="true" data-target="month">Current Month</button>
+            <button type="button" class="prod-tab" role="tab" aria-selected="false" data-target="quarter">Current Quarter</button>
+            <button type="button" class="prod-tab" role="tab" aria-selected="false" data-target="half-year">Current Half-Year</button>
+          </div>
+
+          <div class="prodcard mock-tab-panel" data-product="month">
+            <div class="mock-table-wrap">
+              <table class="mock-table">
+                <thead>
+                  <tr><th>Product</th><th>Sales</th><th>Target</th><th>Achievement</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>SKU A</td><td>RM42,000</td><td>RM45,000</td><td><span class="badge badge--warn">93%</span></td></tr>
+                  <tr><td>SKU B</td><td>RM38,500</td><td>RM40,000</td><td><span class="badge">96%</span></td></tr>
+                  <tr><td>SKU C</td><td>RM25,200</td><td>RM30,000</td><td><span class="badge badge--warn">84%</span></td></tr>
+                  <tr><td>SKU D</td><td>RM51,800</td><td>RM50,000</td><td><span class="badge">104%</span></td></tr>
+                  <tr><td>SKU E</td><td>RM19,600</td><td>RM25,000</td><td><span class="badge badge--warn">78%</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="prodcard mock-tab-panel" data-product="quarter" hidden>
+            <div class="mock-table-wrap">
+              <table class="mock-table">
+                <thead>
+                  <tr><th>Product</th><th>Sales</th><th>Target</th><th>Achievement</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>SKU A</td><td>RM128,000</td><td>RM135,000</td><td><span class="badge badge--warn">95%</span></td></tr>
+                  <tr><td>SKU B</td><td>RM112,400</td><td>RM120,000</td><td><span class="badge badge--warn">94%</span></td></tr>
+                  <tr><td>SKU C</td><td>RM78,900</td><td>RM90,000</td><td><span class="badge badge--warn">88%</span></td></tr>
+                  <tr><td>SKU D</td><td>RM149,500</td><td>RM150,000</td><td><span class="badge">100%</span></td></tr>
+                  <tr><td>SKU E</td><td>RM61,200</td><td>RM75,000</td><td><span class="badge badge--warn">82%</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="prodcard mock-tab-panel" data-product="half-year" hidden>
+            <div class="mock-table-wrap">
+              <table class="mock-table">
+                <thead>
+                  <tr><th>Product</th><th>Sales</th><th>Target</th><th>Achievement</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>SKU A</td><td>RM251,000</td><td>RM270,000</td><td><span class="badge badge--warn">93%</span></td></tr>
+                  <tr><td>SKU B</td><td>RM224,000</td><td>RM240,000</td><td><span class="badge badge--warn">93%</span></td></tr>
+                  <tr><td>SKU C</td><td>RM156,000</td><td>RM180,000</td><td><span class="badge badge--warn">87%</span></td></tr>
+                  <tr><td>SKU D</td><td>RM302,000</td><td>RM300,000</td><td><span class="badge">101%</span></td></tr>
+                  <tr><td>SKU E</td><td>RM118,000</td><td>RM150,000</td><td><span class="badge badge--warn">79%</span></td></tr>
+                </tbody>
+              </table>
+            </div>
           </div>
 
           <p class="device-compare__caption" style="margin-top: 14px;">Illustrative mockup — not actual figures.</p>
@@ -364,9 +416,9 @@
           </div>
 
           <div class="mock-placeholder-row" style="grid-template-columns: minmax(140px, 220px);">
-            <div class="mock-placeholder">
-              <svg class="ico" aria-hidden="true"><use href="#ico-file"/></svg>
-              Chain Logo
+            <div class="mock-photo">
+              <div class="gallery-frame"><img src="grocery.jpg" width="550" height="550" alt="Illustrative chain logo placeholder" loading="lazy" decoding="async"></div>
+              <p class="device-compare__caption">Chain</p>
             </div>
           </div>
 

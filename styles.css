@@ -1567,7 +1567,17 @@ h3 {
   font-size: 0.78rem;
   font-weight: 600;
   color: var(--slate);
-  margin-bottom: 10px;
+  margin-bottom: 4px;
+}
+
+.mock-stat__value {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 8px;
+  font-variant-numeric: tabular-nums;
 }
 
 .mock-stat__bar {
@@ -1629,26 +1639,19 @@ h3 {
   margin-bottom: 18px;
 }
 
-.mock-placeholder {
+.mock-photo {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
   gap: 8px;
-  padding: 20px 14px;
-  min-height: 92px;
-  border-radius: var(--radius-sm);
-  background-color: var(--surface-alt);
-  border: 2px dashed #CBD5E1;
-  color: var(--muted);
-  font-size: 0.78rem;
-  font-weight: 600;
-  text-align: center;
 }
 
-.mock-placeholder .ico {
-  width: 20px;
-  height: 20px;
+.mock-photo .gallery-frame {
+  aspect-ratio: 4 / 3;
+}
+
+.mock-photo .gallery-frame img {
+  object-fit: contain;
+  padding: 10px;
 }
 
 .mock-dashboard__note {
@@ -1664,6 +1667,20 @@ h3 {
 .mock-dashboard__note .ico {
   width: 14px;
   height: 14px;
+}
+
+.mock-tab-panel {
+  display: block;
+  grid-template-columns: none;
+  padding: 0;
+  border-radius: 0;
+  background-color: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+.mock-tab-panel[hidden] {
+  display: none;
 }
 
 .mock-table-wrap {
