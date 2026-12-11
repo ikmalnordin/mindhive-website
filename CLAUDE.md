@@ -4,27 +4,37 @@ This file tells Claude Code what the Mindhive website is for, what the agreed of
 
 ## Business in one paragraph
 
-Mindhive (mindhive.my, Kuala Lumpur and Selangor) helps Malaysian teams escape Excel overload, either by training their people or by automating the process. The owner is narrowing from five offerings to two. The strongest proof is Iman Publication: it had many Excel files and a month of tedious calculations, tried Excel training first, then hired Mindhive for a data warehouse (delivered in 3 months), plus training and monthly support. Their month-long workload became 5 seconds.
+Mindhive Intelligence (mindhive.my, Kuala Lumpur and Selangor) now leads with **Sales Map -> Build -> Run**, for businesses selling across multiple e-commerce platforms (e.g. Shopee, TikTok Shop, Shopify): a fixed-fee Map, then a Build that turns separate platform reports into one trusted sales number and the reporting built on top (royalties, commissions, customer insights), then ongoing Run. Excel Skills Training and the Spreadsheet Automation Sprint stay on the site but are secondary and much less prominent. The strongest proof is IMAN Publication: it sold through its website, Shopify, TikTok and Shopee, each with a different report format; royalty calculations took up to a month every semiannual cycle; Mindhive built them one source of truth, and the royalty run now takes under a minute (about 90% less manual work).
 
-## Decided
+## Decided (pivot: Dec 2026)
 
 ### Core message
-- Umbrella line: "We fix Excel overload: train your team, or automate the process."
-- Lead story: Iman Publication, "From a month of Excel work to 5 seconds."
+- Primary offer: **Sales Map -> Build -> Run**, for businesses selling across multiple e-commerce platforms.
+- Lead story: IMAN Publication, "A month of royalty work, down to under a minute." Do not use "refreshed 4x daily" — use "up-to-date and always-available data".
 - Use "Mindhive Intelligence" (not "Mindhive" alone) in titles and descriptors. Other companies are called Mindhive, so the bare name does not rank well.
+- One primary call to action across the site: **"Book a Sales Map"**. No chatbot, GPT, or second booking path. WhatsApp stays as the fallback contact.
+- Platform names (Shopee, TikTok Shop, Shopify, etc.) are examples of the category "multiple e-commerce platforms" — never imply a closed list.
 
-### The two offers
-1. **Excel Skills Training** (basic to advanced; three levels: Foundations, Intermediate, Advanced)
-2. **Spreadsheet Automation Sprint**
+### The offers
+1. **Sales Map -> Build -> Run** (primary) — see "The Sales Map offer" below.
+2. **Excel Skills Training** (secondary; basic to advanced; three levels: Foundations, Intermediate, Advanced)
+3. **Spreadsheet Automation Sprint** (secondary)
 
-### Top nav structure
-Three items only: **Training, Spreadsheet Automation, Contact**. No standalone "Case Study" link.
-- Training dropdown: Training Hub, Excel Skills Training, Open Cohorts, HRD Corp Claims.
-- Spreadsheet Automation dropdown (trigger links to `/automation-sprint/`): Spreadsheet Automation Sprint, Iman Publication Case Study, FMCG Automation Case Study — in that order.
-- `404.html` keeps its simpler, dropdown-less nav (predates the full redesign): Training, Spreadsheet Automation (label only, same link), Contact — no Case Study link there; case studies stay reachable via the homepage and every other page's dropdown.
+### The Sales Map offer (primary — describe in prose, no prices unless confirmed)
+1. **Map (1 week).** Your platforms, report formats and definitions, plus what you need to be able to answer. You get a go/no-go and a fixed quote, and you keep the map either way.
+2. **Build.** Your platforms connected and standardised (returns, fees, payout timing), one source of truth, and the first output live (royalties, commissions or customer insights).
+3. **Run.** More outputs added, and everything kept working as your platforms change.
+
+`TODO (Ikmal): prices. Proposal being tested: Map about RM4,500, credited toward Build; Build about RM25k fixed; Run about RM2k/month. Do NOT publish these until confirmed.`
+
+### Top nav structure (current)
+**Sales Map | How it works | Case study | Training | Contact**, plus a sticky **Book a Sales Map** button. No dropdowns — "Training" is a single link to `/training/`.
+- `404.html` mirrors the same flat nav (it already had no dropdowns, so this needed no special-casing).
+- The old three-item nav (Training, Spreadsheet Automation, Contact with dropdowns) is superseded; `/training/`, `/excel-training/`, `/cohorts/`, `/hrd-corp-claims/`, `/automation-sprint/` and `/fmcg-case-study/` keep their own body content unchanged — only their nav and footer chrome, and cross-links, follow the new structure.
+- Footer link groups: Sales Map (Sales Map, Case Study), Training (Training Hub, Excel Training, Open Cohorts, HRD Corp Claims), More (Spreadsheet Automation Sprint, FMCG Case Study), Get in Touch.
 
 ### Pricing display
-No prices appear anywhere on the site, for either offer. Every price-bearing line (hero CTAs, offer cards, rate card bullets, FAQ, bundle section, WhatsApp prefilled messages) reads as scope-only or "Request a quote" instead of a number. This applies to training (open cohort, private self-pay, HRD Corp, 3-day programme) and the Automation Sprint (base price and the RM2,000 extras) alike.
+No prices appear anywhere on the site unless the owner has explicitly confirmed a figure for publication. Every price-bearing line (hero CTAs, offer cards, rate card bullets, FAQ, WhatsApp prefilled messages) reads as scope-only, "shared on the booking call", or "Request a quote" instead of a number. This applies to the Sales Map (Map/Build/Run), training (open cohort, private self-pay, HRD Corp, 3-day programme), and the Automation Sprint (base price and the RM2,000 extras) alike.
 
 ### Rate card (internal reference only — do not publish these figures on the site)
 | Offer | Price |
@@ -64,8 +74,9 @@ GenAI deployment, large data warehousing projects, OneGo, Whizzard, Smart Tahfiz
 - Nav: see "Top nav structure" below — this page is reached from the Spreadsheet Automation dropdown and from a line "Read the FMCG automation case study" directly under the existing "Read the Iman Publication case study" line in the homepage's Spreadsheet Automation Sprint card. Footer is untouched (lists itself only, same as every other page lists itself in its own footer).
 - Page lives at `/fmcg-case-study/`.
 
-## Website state (as of 29 Nov 2026)
+## Website state (as of 29 Nov 2026 — historical, superseded by the Dec 2026 pivot above)
 
+Kept for history; the homepage, nav and footer described here were the pre-pivot state and no longer match the live site after the Sales Map pivot.
 Observed from the live site; check against the repo, since this was read from the public pages only.
 - Pages: index.html, training.html, excel-training.html, data-training.html, ai-training.html. The old .html Excel page is a noindex redirect to /excel-training/.
 - Homepage nav: Services, Training, Products, Why Us, Contact. Hero is generic ("Practical Data & AI for businesses ready to move").
@@ -111,12 +122,18 @@ Observed from the live site; check against the repo, since this was read from th
 
 ## Open items (ask the owner)
 
+### From the Sales Map pivot (Dec 2026)
+- Booking link (`BOOKING_URL`) — currently reuses the existing Cal.com consultation calendar in `script.js` as a placeholder.
+- Prices for Map, Build and Run (or confirm "shared on the booking call").
+- IMAN Publication's confirmation of the 90% and RM80k figures, and that "IMAN Media Group" (named testimonial) is the same client as "IMAN Publication" (case study).
+- Confirm the Method wording (homepage "How we make the numbers trustworthy" section) and the Sales Map FAQ answers.
+- Day-by-day outline of the Map week, for `/sales-map/`.
+
+### Carried over
 - Are open cohorts in person (KL or Selangor) or online, and what is the seat cap and first date?
 - Can cohort seats be claimed through HRD Corp, or are cohorts self-pay only? Until confirmed, label cohorts "self-pay" and send claim enquiries to the quote route.
 - Is there a RM3,000 per person open-cohort price for the 3-day programme, or single-day cohorts only?
-- Company-domain email address.
 - Final SEO audit results.
-- Exact definition of the Iman "5 seconds" result, and Iman's permission.
 - Monthly support retainer price (not set).
 
 ## Channels (context for copy)

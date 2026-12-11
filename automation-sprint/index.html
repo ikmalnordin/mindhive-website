@@ -139,6 +139,13 @@
       <path d="M20.5 11.7a8.5 8.5 0 0 1-12.5 7.5L3.5 20.5l1.3-4.3A8.5 8.5 0 1 1 20.5 11.7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
       <path d="M9.3 8.8c.2-.4.4-.4.6-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2 0 .4-.1.6l-.4.5c-.1.1-.2.3-.1.5.4.8 1.2 1.6 2 2 .2.1.4 0 .5-.1l.5-.4c.2-.1.4-.2.6-.1l1.6.7c.3.1.4.3.4.5v.5c0 .2 0 .4-.4.6-.5.4-1.4.6-2.5.3-1.4-.4-3.1-1.6-4.2-3.2-1.1-1.5-1.3-2.9-.6-3.6Z" fill="currentColor"/>
     </symbol>
+    <symbol id="badge-hrd" viewBox="0 0 32 32">
+      <path d="M10 21.5L7.4 28.8 12 26.6 13.3 21.8Z" fill="currentColor" opacity="0.55"/>
+      <path d="M22 21.5L24.6 28.8 20 26.6 18.7 21.8Z" fill="currentColor" opacity="0.55"/>
+      <circle cx="16" cy="13.5" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <circle cx="16" cy="13.5" r="7.4" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="1.6 2.4"/>
+      <path d="M11.8 13.8l2.8 2.8 5.6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
     <symbol id="ico-star" viewBox="0 0 24 24">
       <path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.6l-5.9 3 1.3-6.6-4.9-4.6 6.6-.8z" fill="currentColor"/>
     </symbol>
@@ -155,40 +162,21 @@
     </a>
 
     <nav class="nav__links" id="navlinks" aria-label="Primary">
-      <div class="nav__dropdown">
-        <a class="nav__link nav__link--trigger" href="/training/" aria-haspopup="true" aria-expanded="false">
-          Training
-          <svg class="ico ico--caret" aria-hidden="true"><use href="#ico-chevron"/></svg>
-        </a>
-        <div class="nav__dropdown-menu">
-          <a href="/training/">Training Hub</a>
-          <a href="/excel-training/">Excel Skills Training</a>
-          <a href="/cohorts/">Open Cohorts</a>
-          <a href="/hrd-corp-claims/">HRD Corp Claims</a>
-        </div>
-      </div>
-      <div class="nav__dropdown">
-        <a class="nav__link nav__link--trigger is-active" href="/automation-sprint/" aria-haspopup="true" aria-expanded="false">
-          Spreadsheet Automation
-          <svg class="ico ico--caret" aria-hidden="true"><use href="#ico-chevron"/></svg>
-        </a>
-        <div class="nav__dropdown-menu">
-          <a href="/automation-sprint/">Spreadsheet Automation Sprint</a>
-          <a href="/case-study/">Iman Publication Case Study</a>
-          <a href="/fmcg-case-study/">FMCG Automation Case Study</a>
-        </div>
-      </div>
-      <a class="nav__link" href="#contact">Contact</a>
-      <button type="button" class="btn btn--amber btn--sm nav__cta--mobile" data-cal-link="ikmal-nordin-nyaq9g/30min" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>
+      <a class="nav__link" href="/sales-map/">Sales Map</a>
+      <a class="nav__link" href="/#how-it-works">How it works</a>
+      <a class="nav__link" href="/case-study/">Case study</a>
+      <a class="nav__link" href="/training/">Training</a>
+      <a class="nav__link" href="/#contact">Contact</a>
+      <button type="button" class="btn btn--amber btn--sm nav__cta--mobile" data-cta="book-sales-map" data-cal-link="ikmal-nordin-nyaq9g/30min" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>
         <svg class="ico" aria-hidden="true"><use href="#ico-calendar"/></svg>
-        Book a Free Consultation
+        Book a Sales Map
       </button>
     </nav>
 
     <div class="nav__actions">
-      <button type="button" class="btn btn--amber btn--sm" data-cal-link="ikmal-nordin-nyaq9g/30min" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>
+      <button type="button" class="btn btn--amber btn--sm" data-cta="book-sales-map" data-cal-link="ikmal-nordin-nyaq9g/30min" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>
         <svg class="ico" aria-hidden="true"><use href="#ico-calendar"/></svg>
-        Book a Free Consultation
+        Book a Sales Map
       </button>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="navlinks" aria-label="Toggle navigation menu">
         <svg class="ico" aria-hidden="true"><use href="#ico-menu"/></svg>
@@ -435,8 +423,22 @@
           <img class="foot__logo" src="/logo-white.png" width="454" height="132" alt="Mindhive" loading="lazy" decoding="async">
         </a>
         <p class="foot__tagline">
-          Excel training and spreadsheet automation for Malaysian teams.
+          One trusted sales number across your e-commerce platforms.
         </p>
+        <div class="foot__badge">
+          <span class="badge-seal badge-seal--dark">
+            <svg class="badge-seal__icon" aria-hidden="true"><use href="#badge-hrd"/></svg>
+            HRD Corp Claimable
+          </span>
+        </div>
+      </div>
+
+      <div>
+        <p class="foot__heading">Sales Map</p>
+        <ul class="foot__list">
+          <li><a href="/sales-map/">Sales Map</a></li>
+          <li><a href="/case-study/">Case Study</a></li>
+        </ul>
       </div>
 
       <div>
@@ -444,14 +446,16 @@
         <ul class="foot__list">
           <li><a href="/training/">Training Hub</a></li>
           <li><a href="/excel-training/">Excel Training</a></li>
+          <li><a href="/cohorts/">Open Cohorts</a></li>
+          <li><a href="/hrd-corp-claims/">HRD Corp Claims</a></li>
         </ul>
       </div>
 
       <div>
-        <p class="foot__heading">Automation Sprint</p>
+        <p class="foot__heading">More</p>
         <ul class="foot__list">
           <li><a href="/automation-sprint/">Spreadsheet Automation Sprint</a></li>
-          <li><a href="/case-study/">Case Study: Iman Publication</a></li>
+          <li><a href="/fmcg-case-study/">FMCG Case Study</a></li>
         </ul>
       </div>
 
@@ -460,7 +464,7 @@
         <ul class="foot__list">
           <li><a href="mailto:info@mindhive.my">info@mindhive.my</a></li>
           <li><a href="tel:+60166078728">+6016-607 8728</a></li>
-          <li><a href="https://wa.me/60166078728?text=Hi%20Mindhive%2C%20I%27d%20like%20to%20enquire%20about%20the%20Automation%20Sprint." target="_blank" rel="noopener noreferrer">WhatsApp Us</a></li>
+          <li><a href="https://wa.me/60166078728?text=Hi%20Mindhive%2C%20I%27d%20like%20to%20book%20a%20Sales%20Map." target="_blank" rel="noopener noreferrer">WhatsApp Us</a></li>
           <li><a href="https://www.linkedin.com/company/mindhiveintelligence" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
         </ul>
       </div>
