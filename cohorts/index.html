@@ -98,7 +98,16 @@
     <nav class="nav__links" id="navlinks" aria-label="Primary">
       <a class="nav__link" href="/sales-map/">Sales Map</a>
       <a class="nav__link" href="/#how-it-works">How it works</a>
-      <a class="nav__link" href="/case-study/">Case study</a>
+      <div class="nav__dropdown">
+        <a class="nav__link nav__link--trigger" href="/case-study/" aria-haspopup="true" aria-expanded="false">
+          Case study
+          <svg class="ico ico--caret" aria-hidden="true"><use href="#ico-chevron"/></svg>
+        </a>
+        <div class="nav__dropdown-menu">
+          <a href="/case-study/">IMAN Publication</a>
+          <a href="/fmcg-case-study/">FMCG Manufacturer</a>
+        </div>
+      </div>
       <a class="nav__link is-active" href="/training/">Training</a>
       <a class="nav__link" href="/#contact">Contact</a>
       <button type="button" class="btn btn--amber btn--sm nav__cta--mobile" data-cta="book-sales-map" data-cal-link="ikmal-nordin-nyaq9g/30min" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>
