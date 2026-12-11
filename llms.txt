@@ -1,12 +1,12 @@
 # Mindhive
 
-> Mindhive is a Malaysian data and AI specialist. It builds data infrastructure, deploys generative AI, and delivers hands-on corporate training in Excel, data analytics, and AI — positioned as a strategic partner in digital transformation rather than a one-off vendor.
+> Mindhive Intelligence helps Malaysian businesses that sell across multiple e-commerce platforms (e.g. Shopee, TikTok Shop, Shopify) turn separate platform reports into one trusted sales number, then builds the reporting (royalties, commissions, customer insights) that drives decisions on top. It also offers Excel Skills Training and a Spreadsheet Automation Sprint.
 
 ## Services
 
-- Generative AI Deployment: backend-to-interface AI systems, including document extraction and workflow automation, custom AI assistants grounded on a client's own data, and production interfaces built for daily adoption.
-- Data Warehousing: end-to-end data warehousing, consolidating spreadsheets, ERPs, and sales channels into automated pipelines and single-source-of-truth dashboards.
+- Sales Map -> Build -> Run: a fixed-fee, 1-week Sales Map (platforms, report formats, metric definitions, go/no-go, fixed quote), then a Build (platforms connected and standardised, one source of truth, first output live), then Run (more outputs added, kept working as platforms change). See [The Sales Map](https://www.mindhive.my/sales-map/).
 - Corporate Training: hands-on Excel, Data, and AI training for Malaysian teams, delivered onsite across Malaysia or live online. Training is HRD Corp Claimable through a training partner (Mindhive is not itself a directly registered HRD Corp provider).
+- Spreadsheet Automation Sprint: a smaller, fixed-scope engagement automating one report or workflow in Google Sheets.
 
 ## Training pages
 

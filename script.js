@@ -7,6 +7,28 @@
 (function () {
   "use strict";
 
+  // Config: single source of truth for the primary CTA link and the
+  // WhatsApp fallback. BOOKING_URL is a TODO for Ikmal to confirm (final
+  // Sales Map booking page); it currently reuses the existing Cal.com
+  // consultation calendar so every "Book a Sales Map" button keeps working.
+  var BOOKING_URL = "https://cal.com/ikmal-nordin-nyaq9g/30min";
+  var WHATSAPP_URL = "https://wa.me/60166078728";
+
+  // 0. Track every "Book a Sales Map" click by its location on the page
+  var ctaButtons = document.querySelectorAll("[data-cta]");
+  if (ctaButtons.length > 0) {
+    ctaButtons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        if (typeof window.gtag === "function") {
+          window.gtag("event", "cta_click", {
+            cta: btn.getAttribute("data-cta"),
+            page_path: window.location.pathname
+          });
+        }
+      });
+    });
+  }
+
   var nav = document.querySelector(".nav");
   var toggle = document.querySelector(".nav__toggle");
   var navLinks = document.querySelectorAll(".nav__link");

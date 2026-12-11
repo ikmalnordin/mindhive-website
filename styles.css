@@ -2189,7 +2189,7 @@ h3 {
 
 .foot__grid {
   display: grid;
-  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  grid-template-columns: 1.2fr 1fr 1fr 1fr 1fr;
   gap: 36px;
 }
 
@@ -2737,7 +2737,7 @@ h3 {
   }
 
   .foot__grid {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
   }
 }
 
@@ -2781,7 +2781,7 @@ h3 {
     margin-top: 2px;
   }
 
-  .nav__cta--mobile {
+  .nav__links .nav__cta--mobile {
     display: inline-flex;
     width: 100%;
     margin-top: 14px;

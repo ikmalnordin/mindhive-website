@@ -165,6 +165,9 @@
     <symbol id="ico-chevron" viewBox="0 0 20 20">
       <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
     </symbol>
+    <symbol id="ico-quote" viewBox="0 0 24 24">
+      <path d="M9.5 7C6.5 8.2 5 10.3 5 13c0 2.2 1.6 3.6 3.4 3.6 1.7 0 3-1.3 3-3 0-1.6-1.2-2.8-2.7-2.9.3-1.3 1.3-2.4 2.8-3.1L9.5 7zm8 0C14.5 8.2 13 10.3 13 13c0 2.2 1.6 3.6 3.4 3.6 1.7 0 3-1.3 3-3 0-1.6-1.2-2.8-2.7-2.9.3-1.3 1.3-2.4 2.8-3.1L17.5 7z" fill="currentColor"/>
+    </symbol>
     <symbol id="badge-hrd" viewBox="0 0 32 32">
       <path d="M10 21.5L7.4 28.8 12 26.6 13.3 21.8Z" fill="currentColor" opacity="0.55"/>
       <path d="M22 21.5L24.6 28.8 20 26.6 18.7 21.8Z" fill="currentColor" opacity="0.55"/>
@@ -196,40 +199,21 @@
     </a>
 
     <nav class="nav__links" id="navlinks" aria-label="Primary">
-      <div class="nav__dropdown">
-        <a class="nav__link nav__link--trigger is-active" href="/training/" aria-haspopup="true" aria-expanded="false">
-          Training
-          <svg class="ico ico--caret" aria-hidden="true"><use href="#ico-chevron"/></svg>
-        </a>
-        <div class="nav__dropdown-menu">
-          <a href="/training/">Training Hub</a>
-          <a href="/excel-training/">Excel Skills Training</a>
-          <a href="/cohorts/">Open Cohorts</a>
-          <a href="/hrd-corp-claims/">HRD Corp Claims</a>
-        </div>
-      </div>
-      <div class="nav__dropdown">
-        <a class="nav__link nav__link--trigger" href="/automation-sprint/" aria-haspopup="true" aria-expanded="false">
-          Spreadsheet Automation
-          <svg class="ico ico--caret" aria-hidden="true"><use href="#ico-chevron"/></svg>
-        </a>
-        <div class="nav__dropdown-menu">
-          <a href="/automation-sprint/">Spreadsheet Automation Sprint</a>
-          <a href="/case-study/">Iman Publication Case Study</a>
-          <a href="/fmcg-case-study/">FMCG Automation Case Study</a>
-        </div>
-      </div>
-      <a class="nav__link" href="#contact">Contact</a>
-      <button type="button" class="btn btn--amber btn--sm nav__cta--mobile" data-cal-link="ikmal-nordin-nyaq9g/30min" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>
+      <a class="nav__link" href="/sales-map/">Sales Map</a>
+      <a class="nav__link" href="/#how-it-works">How it works</a>
+      <a class="nav__link" href="/case-study/">Case study</a>
+      <a class="nav__link is-active" href="/training/">Training</a>
+      <a class="nav__link" href="/#contact">Contact</a>
+      <button type="button" class="btn btn--amber btn--sm nav__cta--mobile" data-cta="book-sales-map" data-cal-link="ikmal-nordin-nyaq9g/30min" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>
         <svg class="ico" aria-hidden="true"><use href="#ico-calendar"/></svg>
-        Book a Free Consultation
+        Book a Sales Map
       </button>
     </nav>
 
     <div class="nav__actions">
-      <button type="button" class="btn btn--amber btn--sm" data-cal-link="ikmal-nordin-nyaq9g/30min" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>
+      <button type="button" class="btn btn--amber btn--sm" data-cta="book-sales-map" data-cal-link="ikmal-nordin-nyaq9g/30min" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>
         <svg class="ico" aria-hidden="true"><use href="#ico-calendar"/></svg>
-        Book a Free Consultation
+        Book a Sales Map
       </button>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="navlinks" aria-label="Toggle navigation menu">
         <svg class="ico" aria-hidden="true"><use href="#ico-menu"/></svg>
@@ -287,6 +271,11 @@
           <div class="stat">
             <span class="stat__num stat__num--amber">100%</span>
             <span>recommended by participants</span>
+          </div>
+          <span class="stat__sep" aria-hidden="true"></span>
+          <div class="stat">
+            <span class="stat__num stat__num--amber">95%</span>
+            <span>4 &amp; 5 star session ratings</span>
           </div>
           <span class="stat__sep" aria-hidden="true"></span>
           <span class="badge-seal">
@@ -455,6 +444,135 @@
     </div>
   </section>
 
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">
+          <span class="eyebrow__dot" aria-hidden="true"></span>
+          Testimonials
+        </span>
+        <h2>What participants say.</h2>
+        <p class="lead">
+          Real feedback from the teams we've trained.
+        </p>
+      </div>
+
+      <div class="testimonial-grid">
+        <article class="testimonial-card reveal">
+          <svg class="testimonial-card__mark" aria-hidden="true"><use href="#ico-quote"/></svg>
+          <p class="testimonial-card__quote">"Learning new coding language, how to use the right chart for the right data."</p>
+          <div class="testimonial-card__foot">
+            <span class="testimonial-card__avatar" aria-hidden="true">N</span>
+            <span class="testimonial-card__who">
+              <span class="testimonial-card__name">Nawal Adlina Mohd Ikbal</span>
+              <span class="testimonial-card__org">IMAN Media Group</span>
+            </span>
+            <img class="testimonial-card__logo" src="/clients/iman.png" width="260" height="95" alt="IMAN" loading="lazy" decoding="async">
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal">
+          <svg class="testimonial-card__mark" aria-hidden="true"><use href="#ico-quote"/></svg>
+          <p class="testimonial-card__quote">"Very excellent and structured."</p>
+          <div class="testimonial-card__foot">
+            <span class="testimonial-card__avatar" aria-hidden="true">E</span>
+            <span class="testimonial-card__who">
+              <span class="testimonial-card__name">Emylinda</span>
+              <span class="testimonial-card__org">MHTC</span>
+            </span>
+            <img class="testimonial-card__logo" src="/clients/mhtc.png" width="140" height="27" alt="MHTC" loading="lazy" decoding="async">
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal">
+          <svg class="testimonial-card__mark" aria-hidden="true"><use href="#ico-quote"/></svg>
+          <p class="testimonial-card__quote">"Easy to use dashboard, save a lot time to make dashboard."</p>
+          <div class="testimonial-card__foot">
+            <span class="testimonial-card__avatar" aria-hidden="true">E</span>
+            <span class="testimonial-card__who">
+              <span class="testimonial-card__name">Emieza</span>
+              <span class="testimonial-card__org">MPJasin</span>
+            </span>
+            <img class="testimonial-card__logo" src="/clients/mpj.png" width="104" height="104" alt="MPJasin" loading="lazy" decoding="async">
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal">
+          <svg class="testimonial-card__mark" aria-hidden="true"><use href="#ico-quote"/></svg>
+          <p class="testimonial-card__quote">"Thank you sir, such a great training and experience!"</p>
+          <div class="testimonial-card__foot">
+            <span class="testimonial-card__avatar" aria-hidden="true">H</span>
+            <span class="testimonial-card__who">
+              <span class="testimonial-card__name">Hairun</span>
+              <span class="testimonial-card__org">ICT Johor</span>
+            </span>
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal">
+          <svg class="testimonial-card__mark" aria-hidden="true"><use href="#ico-quote"/></svg>
+          <p class="testimonial-card__quote">"The interaction &amp; explanation that is kept simple for beginners, and hands-on activity. Well done!"</p>
+          <div class="testimonial-card__foot">
+            <span class="testimonial-card__avatar" aria-hidden="true">N</span>
+            <span class="testimonial-card__who">
+              <span class="testimonial-card__name">Nurhafizah Ibrahim</span>
+              <span class="testimonial-card__org">Training Participant</span>
+            </span>
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal">
+          <svg class="testimonial-card__mark" aria-hidden="true"><use href="#ico-quote"/></svg>
+          <p class="testimonial-card__quote">"Thank you tuan Ikmal. Keep it up! New skills relevant to my work and general daily use."</p>
+          <div class="testimonial-card__foot">
+            <span class="testimonial-card__avatar" aria-hidden="true">N</span>
+            <span class="testimonial-card__who">
+              <span class="testimonial-card__name">Naqiyuddin Misran</span>
+              <span class="testimonial-card__org">NCER Malaysia</span>
+            </span>
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal">
+          <svg class="testimonial-card__mark" aria-hidden="true"><use href="#ico-quote"/></svg>
+          <p class="testimonial-card__quote">"Jazakallah khair, Akhi Ikmal — very informative session!"</p>
+          <div class="testimonial-card__foot">
+            <span class="testimonial-card__avatar" aria-hidden="true">A</span>
+            <span class="testimonial-card__who">
+              <span class="testimonial-card__name">Asma Ruslan</span>
+              <span class="testimonial-card__org">Ikram Muda Batu</span>
+            </span>
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal">
+          <svg class="testimonial-card__mark" aria-hidden="true"><use href="#ico-quote"/></svg>
+          <p class="testimonial-card__quote">"I can strengthen my Excel skills and discover new features like VLOOKUP and HLOOKUP."</p>
+          <div class="testimonial-card__foot">
+            <span class="testimonial-card__avatar" aria-hidden="true">I</span>
+            <span class="testimonial-card__who">
+              <span class="testimonial-card__name">Izhar Nordin</span>
+              <span class="testimonial-card__org">Cognizant</span>
+            </span>
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal">
+          <svg class="testimonial-card__mark" aria-hidden="true"><use href="#ico-quote"/></svg>
+          <p class="testimonial-card__quote">"So many things I could learn using Excel related to my work — it really helps with the job."</p>
+          <div class="testimonial-card__foot">
+            <span class="testimonial-card__avatar" aria-hidden="true">A</span>
+            <span class="testimonial-card__who">
+              <span class="testimonial-card__name">Azwa Rieza</span>
+              <span class="testimonial-card__org">Reca Clinic</span>
+            </span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <!-- ============ FAQ ============ -->
   <section class="section section--alt">
     <div class="container container--narrow">
@@ -549,7 +667,7 @@
           <img class="foot__logo" src="/logo-white.png" width="454" height="132" alt="Mindhive" loading="lazy" decoding="async">
         </a>
         <p class="foot__tagline">
-          Excel training and spreadsheet automation for Malaysian teams.
+          One trusted sales number across your e-commerce platforms.
         </p>
         <div class="foot__badge">
           <span class="badge-seal badge-seal--dark">
@@ -560,22 +678,28 @@
       </div>
 
       <div>
+        <p class="foot__heading">Sales Map</p>
+        <ul class="foot__list">
+          <li><a href="/sales-map/">Sales Map</a></li>
+          <li><a href="/case-study/">Case Study</a></li>
+        </ul>
+      </div>
+
+      <div>
         <p class="foot__heading">Training</p>
         <ul class="foot__list">
           <li><a href="/training/">Training Hub</a></li>
           <li><a href="/excel-training/">Excel Training</a></li>
           <li><a href="/cohorts/">Open Cohorts</a></li>
           <li><a href="/hrd-corp-claims/">HRD Corp Claims</a></li>
-          <li><a href="/data-training/">Data Training</a></li>
-          <li><a href="/ai-training/">AI Training</a></li>
         </ul>
       </div>
 
       <div>
-        <p class="foot__heading">Automation Sprint</p>
+        <p class="foot__heading">More</p>
         <ul class="foot__list">
           <li><a href="/automation-sprint/">Spreadsheet Automation Sprint</a></li>
-          <li><a href="/case-study/">Case Study: Iman Publication</a></li>
+          <li><a href="/fmcg-case-study/">FMCG Case Study</a></li>
         </ul>
       </div>
 
@@ -584,7 +708,7 @@
         <ul class="foot__list">
           <li><a href="mailto:info@mindhive.my">info@mindhive.my</a></li>
           <li><a href="tel:+60166078728">+6016-607 8728</a></li>
-          <li><a href="https://wa.me/60166078728?text=Hi%20Mindhive%2C%20I%27d%20like%20to%20enquire%20about%20corporate%20training." target="_blank" rel="noopener noreferrer">WhatsApp Us</a></li>
+          <li><a href="https://wa.me/60166078728?text=Hi%20Mindhive%2C%20I%27d%20like%20to%20book%20a%20Sales%20Map." target="_blank" rel="noopener noreferrer">WhatsApp Us</a></li>
           <li><a href="https://www.linkedin.com/company/mindhiveintelligence" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
         </ul>
       </div>
